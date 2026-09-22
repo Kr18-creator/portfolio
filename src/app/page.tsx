@@ -44,11 +44,13 @@ function Timeline({ items }: { items: TimelineItem[] }) {
             </h4>
             <span className="font-mono text-sm text-muted">{item.period}</span>
           </div>
-          <ul className="mt-2 list-disc space-y-1 pl-5 text-muted">
-            {item.points.map((point) => (
-              <li key={point}>{point}</li>
-            ))}
-          </ul>
+          {item.points.length > 0 && (
+            <ul className="mt-2 list-disc space-y-1 pl-5 text-muted">
+              {item.points.map((point) => (
+                <li key={point}>{point}</li>
+              ))}
+            </ul>
+          )}
         </li>
       ))}
     </ol>

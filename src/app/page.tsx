@@ -109,6 +109,16 @@ export default function Home() {
               <p key={paragraph}>{paragraph}</p>
             ))}
           </div>
+          <ul className="mt-8 flex flex-wrap gap-2">
+            {profile.skills.map((skill) => (
+              <li
+                key={skill}
+                className="rounded-full border border-border bg-card px-3 py-1 font-mono text-sm text-muted"
+              >
+                {skill}
+              </li>
+            ))}
+          </ul>
         </Section>
 
         <Section id="projects" title="Projects">

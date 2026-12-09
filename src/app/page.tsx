@@ -1,4 +1,5 @@
 import { education, experience, profile, projects, type TimelineItem } from "@/data/portfolio";
+import PortfolioEnhancements from "@/components/PortfolioEnhancements";
 
 const nav = [
   ["#about", "About"], ["#experience", "Experience"], ["#projects", "Projects"],
@@ -24,6 +25,7 @@ function Timeline({ items }: { items: TimelineItem[] }) {
 export default function Home() {
   return (
     <>
+      <PortfolioEnhancements />
       <header className="topbar">
         <a className="brand" href="#top" aria-label="Back to top"><span>KR</span><b>KUMARI RASHMI</b></a>
         <nav aria-label="Main navigation">
@@ -35,11 +37,13 @@ export default function Home() {
       <main id="top">
         <section className="hero">
           <div className="hero-watermark" aria-hidden="true">KUMARI</div>
+          <div className="hero-orbit" aria-hidden="true"><span /><i /></div>
+          <div className="hero-scanline" aria-hidden="true" />
           <p className="eyebrow">AI · BACKEND · TECHNICAL LEAD</p>
           <div className="hero-grid">
             <div className="hero-copy">
               <h1><span>KUMARI</span><span>RASHMI</span></h1>
-              <p className="hero-summary"><strong>Backend and GenAI engineer</strong> with 5+ years of experience. Building production platforms for <strong>Pfizer, Eli Lilly and Revvity</strong> across RAG, forecasting, pharma analytics and distributed systems.</p>
+              <p className="hero-summary"><strong>Backend and GenAI engineer</strong> with 5+ years of experience across <strong>MResult, Gamers Tag, Kaamwork and Apty</strong>. Building AI, analytics and distributed platforms across RAG, forecasting, pharma systems and real-time services.</p>
             </div>
 
             <aside className="hero-panel">

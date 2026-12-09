@@ -7,10 +7,10 @@ export const profile = {
   name: "Kumari Rashmi",
   role: "AI · Backend Engineer · Technical Lead",
   tagline:
-    "Backend and GenAI engineer with 5+ years of experience designing and shipping production systems end to end.",
+    "Backend and GenAI engineer with 5+ years of experience across MResult, Gamers Tag, Kaamwork and Apty, designing and shipping production systems end to end.",
   about: [
-    "I'm a backend and GenAI engineer currently leading AI and analytics platforms for pharmaceutical clients including Pfizer, Eli Lilly and Revvity.",
-    "I specialize in Python, FastAPI, RAG and agentic AI systems, forecasting analytics and data pipelines—with earlier experience scaling real-time, event-driven Node.js and TypeScript backends.",
+    "I'm a backend and GenAI engineer with experience at MResult, Gamers Tag, Kaamwork and Apty, currently leading AI and analytics platforms for pharmaceutical clients including Pfizer, Eli Lilly and Revvity.",
+    "I specialize in Python, FastAPI, RAG and agentic AI systems, forecasting analytics and data pipelines—alongside real-time, event-driven Node.js and TypeScript backends, distributed systems, and scalable onboarding and invoicing platforms.",
   ],
   skills: [
     "Python", "SQL", "TypeScript", "JavaScript", "Bash",
@@ -53,8 +53,8 @@ export const projects: Project[] = [
   {
     title: "Gamers Tag Platform",
     description:
-      "A real-time tournament, chat and community platform backed by distributed REST and event-driven WebSocket services with Redis.",
-    tech: ["Node.js", "TypeScript", "WebSockets", "Redis", "Neo4j"],
+      "A real-time tournament, chat and community platform backed by distributed REST and event-driven WebSocket services with Redis. Includes GT Job and GT News recommendation systems that suggest relevant jobs and news using user interests, engagement signals and AI-assisted content processing.",
+    tech: ["Node.js", "TypeScript", "WebSockets", "Redis", "Neo4j", "Python", "AI / ML", "Content Pipelines", "n8n", "Recommendations"],
   },
   {
     title: "Sciquery & Assay Portal",

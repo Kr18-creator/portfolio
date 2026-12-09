@@ -92,6 +92,7 @@ export const experience: TimelineItem[] = [
       "Architected REST and event-driven WebSocket services with Redis, reducing latency by 20% for concurrent users.",
       "Automated 80% of operational workflows with n8n and AI-assisted content processing, reducing manual workforce needs by 65%.",
       "Migrated JavaScript services to TypeScript and re-architected PostgreSQL data into Neo4j, improving graph query performance 3x.",
+      "Built GT Job and GT News recommendation systems to deliver personalized jobs and news using user interests, engagement signals and AI-assisted content processing.",
     ],
   },
   {

@@ -1,209 +1,118 @@
-import {
-  education,
-  experience,
-  profile,
-  projects,
-  type TimelineItem,
-} from "@/data/portfolio";
+import { education, experience, profile, projects, type TimelineItem } from "@/data/portfolio";
 
 const nav = [
-  { href: "#about", label: "About" },
-  { href: "#projects", label: "Projects" },
-  { href: "#experience", label: "Experience" },
-  { href: "#contact", label: "Contact" },
-];
-
-function Section({
-  id,
-  title,
-  children,
-}: {
-  id: string;
-  title: string;
-  children: React.ReactNode;
-}) {
-  return (
-    <section id={id} className="scroll-mt-24 py-16">
-      <h2 className="mb-8 font-mono text-sm uppercase tracking-widest text-accent">
-        {title}
-      </h2>
-      {children}
-    </section>
-  );
-}
+  ["#about", "About"], ["#experience", "Experience"], ["#projects", "Projects"],
+  ["#education", "Education"], ["#skills", "Skills"], ["#contact", "Contact"],
+] as const;
 
 function Timeline({ items }: { items: TimelineItem[] }) {
   return (
-    <ol className="space-y-8 border-l border-border pl-6">
+    <div className="timeline">
       {items.map((item) => (
-        <li key={`${item.org}-${item.title}`} className="relative">
-          <span className="absolute -left-[29px] top-1.5 h-2.5 w-2.5 rounded-full bg-accent" />
-          <div className="flex flex-wrap items-baseline justify-between gap-x-4">
-            <h4 className="font-semibold">
-              {item.title} <span className="text-muted">· {item.org}</span>
-            </h4>
-            <span className="font-mono text-sm text-muted">{item.period}</span>
+        <article className="timeline-item" key={`${item.org}-${item.title}`}>
+          <div className="timeline-dot" />
+          <div className="timeline-heading">
+            <div><p className="timeline-period">{item.period}</p><h3>{item.title}</h3><p className="timeline-org">{item.org}</p></div>
           </div>
-          {item.points.length > 0 && (
-            <ul className="mt-2 list-disc space-y-1 pl-5 text-muted">
-              {item.points.map((point) => (
-                <li key={point}>{point}</li>
-              ))}
-            </ul>
-          )}
-        </li>
+          <ul>{item.points.map((point) => <li key={point}>{point}</li>)}</ul>
+        </article>
       ))}
-    </ol>
+    </div>
   );
 }
 
 export default function Home() {
   return (
     <>
-      <header className="sticky top-0 z-10 border-b border-border bg-background/80 backdrop-blur">
-        <nav className="mx-auto flex max-w-3xl items-center justify-between px-4 py-4">
-          <a href="#" className="font-semibold">
-            {profile.name}
-          </a>
-          <ul className="flex gap-4 text-sm text-muted sm:gap-6">
-            {nav.map((item) => (
-              <li key={item.href}>
-                <a href={item.href} className="hover:text-foreground">
-                  {item.label}
-                </a>
-              </li>
-            ))}
-          </ul>
+      <header className="topbar">
+        <a className="brand" href="#top" aria-label="Back to top"><span>KR</span><b>KUMARI RASHMI</b></a>
+        <nav aria-label="Main navigation">
+          {nav.map(([href, label]) => <a key={href} href={href}>{label}</a>)}
         </nav>
+        <a className="resume-link" href={profile.resumeUrl} target="_blank" rel="noopener noreferrer">Resume ↗</a>
       </header>
 
-      <main className="mx-auto w-full max-w-3xl flex-1 px-4">
-        <section className="py-24">
-          <p className="font-mono text-sm text-accent">Hi, I&apos;m</p>
-          <h1 className="mt-2 text-4xl font-bold tracking-tight sm:text-6xl">
-            {profile.name}
-          </h1>
-          <p className="mt-3 text-xl text-muted sm:text-2xl">{profile.role}</p>
-          <p className="mt-6 max-w-xl text-lg text-muted">{profile.tagline}</p>
-          <div className="mt-8 flex flex-wrap gap-3">
-            <a
-              href="#projects"
-              className="rounded-lg bg-accent px-5 py-2.5 font-medium text-white hover:opacity-90"
-            >
-              View projects
-            </a>
-            <a
-              href={profile.resumeUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="rounded-lg border border-border px-5 py-2.5 font-medium hover:bg-card"
-            >
-              Resume
-            </a>
+      <main id="top">
+        <section className="hero">
+          <div className="hero-watermark" aria-hidden="true">KUMARI</div>
+          <p className="eyebrow">AI · BACKEND · TECHNICAL LEAD</p>
+          <div className="hero-grid">
+            <div className="hero-copy">
+              <h1><span>KUMARI</span><span>RASHMI</span></h1>
+              <p className="hero-summary"><strong>Backend and GenAI engineer</strong> with 5+ years of experience. Building production platforms for <strong>Pfizer, Eli Lilly and Revvity</strong> across RAG, forecasting, pharma analytics and distributed systems.</p>
+            </div>
+
+            <aside className="hero-panel">
+              <div className="availability"><span><i /> OPEN FOR WORK</span><b>IMMEDIATE</b></div>
+              <dl>
+                <div><dt>Focus</dt><dd>Backend · GenAI · System Design</dd></div>
+                <div><dt>Location</dt><dd>Bengaluru · Open to Remote</dd></div>
+                <div><dt>Type</dt><dd>Full-Time · Consulting</dd></div>
+              </dl>
+            </aside>
+          </div>
+
+          <div className="stats" aria-label="Career statistics">
+            <div><strong>5+</strong><span>YEARS</span></div>
+            <div><strong>10M+</strong><span>DATA RECORDS CORRECTED</span></div>
+            <div><strong>37%</strong><span>FEWER STOCKOUTS</span></div>
+            <div><strong>$25M</strong><span>COST SAVINGS</span></div>
           </div>
         </section>
 
-        <Section id="about" title="About">
-          <div className="space-y-4 text-lg text-muted">
-            {profile.about.map((paragraph) => (
-              <p key={paragraph}>{paragraph}</p>
-            ))}
+        <section id="about" className="section about-section">
+          <p className="section-kicker">01 · PROFILE</p>
+          <div className="section-grid">
+            <h2>Building systems<br />that do the work.</h2>
+            <div className="prose">{profile.about.map((p) => <p key={p}>{p}</p>)}</div>
           </div>
-          <ul className="mt-8 flex flex-wrap gap-2">
-            {profile.skills.map((skill) => (
-              <li
-                key={skill}
-                className="rounded-full border border-border bg-card px-3 py-1 font-mono text-sm text-muted"
-              >
-                {skill}
-              </li>
-            ))}
-          </ul>
-        </Section>
+        </section>
 
-        <Section id="projects" title="Projects">
-          <div className="grid gap-4 sm:grid-cols-2">
-            {projects.map((project) => (
-              <article
-                key={project.title}
-                className="flex flex-col rounded-xl border border-border bg-card p-5"
-              >
-                <h3 className="text-lg font-semibold">{project.title}</h3>
-                <p className="mt-2 flex-1 text-muted">{project.description}</p>
-                <ul className="mt-4 flex flex-wrap gap-2">
-                  {project.tech.map((t) => (
-                    <li
-                      key={t}
-                      className="rounded-full border border-border px-2.5 py-0.5 font-mono text-xs text-muted"
-                    >
-                      {t}
-                    </li>
-                  ))}
-                </ul>
-                <div className="mt-4 flex gap-4 text-sm font-medium">
-                  {project.github && (
-                    <a
-                      href={project.github}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="text-accent hover:underline"
-                    >
-                      GitHub ↗
-                    </a>
-                  )}
-                  {project.demo && (
-                    <a
-                      href={project.demo}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="text-accent hover:underline"
-                    >
-                      Live demo ↗
-                    </a>
-                  )}
-                </div>
+        <section id="experience" className="section">
+          <p className="section-kicker">02 · EXPERIENCE</p>
+          <Timeline items={experience} />
+        </section>
+
+        <section id="projects" className="section">
+          <p className="section-kicker">03 · SELECTED WORK</p>
+          <div className="project-grid">
+            {projects.map((project, index) => (
+              <article className="project-card" key={project.title}>
+                <div className="project-number">0{index + 1}</div>
+                <h3>{project.title}</h3>
+                <p>{project.description}</p>
+                <ul>{project.tech.map((tech) => <li key={tech}>{tech}</li>)}</ul>
+                {project.github && <a href={project.github} target="_blank" rel="noopener noreferrer">View source ↗</a>}
               </article>
             ))}
           </div>
-        </Section>
+        </section>
 
-        <Section id="experience" title="Experience & Education">
-          <h3 className="mb-6 text-xl font-semibold">Experience</h3>
-          <Timeline items={experience} />
-          <h3 className="mb-6 mt-12 text-xl font-semibold">Education</h3>
+        <section id="education" className="section">
+          <p className="section-kicker">04 · EDUCATION</p>
           <Timeline items={education} />
-        </Section>
+        </section>
 
-        <Section id="contact" title="Contact">
-          <p className="max-w-xl text-lg text-muted">
-            I&apos;m open to new opportunities and collaborations. The best way
-            to reach me is by email.
-          </p>
-          <div className="mt-6 flex flex-wrap items-center gap-3">
-            <a
-              href={`mailto:${profile.email}`}
-              className="rounded-lg bg-accent px-5 py-2.5 font-medium text-white hover:opacity-90"
-            >
-              {profile.email}
-            </a>
-            {profile.socials.map((s) => (
-              <a
-                key={s.label}
-                href={s.href}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="rounded-lg border border-border px-5 py-2.5 font-medium hover:bg-card"
-              >
-                {s.label}
-              </a>
-            ))}
+        <section id="skills" className="section">
+          <p className="section-kicker">05 · TOOLKIT</p>
+          <h2 className="skills-title">Technologies<br />I work with.</h2>
+          <div className="skills-grid">{profile.skills.map((skill) => <div key={skill}><span>•</span>{skill}</div>)}</div>
+        </section>
+
+        <section id="contact" className="contact-section">
+          <p className="section-kicker">06 · CONTACT</p>
+          <h2>Let's build<br />something useful.</h2>
+          <div className="contact-actions">
+            <a className="primary" href={`mailto:${profile.email}`}>Email me</a>
+            <a href={profile.socials[1].href} target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+            <a href={profile.socials[0].href} target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            <a href={profile.resumeUrl} target="_blank" rel="noopener noreferrer">Resume ↗</a>
           </div>
-        </Section>
+          <p className="contact-meta">{profile.location} · {profile.email} · {profile.phone}</p>
+        </section>
       </main>
 
-      <footer className="border-t border-border py-8 text-center text-sm text-muted">
-        © {new Date().getFullYear()} {profile.name}
-      </footer>
+      <footer><span>KR · KUMARI RASHMI</span><span>© {new Date().getFullYear()}</span></footer>
     </>
   );
 }

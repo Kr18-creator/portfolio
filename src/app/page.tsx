@@ -43,7 +43,7 @@ export default function Home() {
           <div className="hero-grid">
             <div className="hero-copy">
               <h1><span>KUMARI</span><span>RASHMI</span></h1>
-              <p className="hero-summary"><strong>Backend and GenAI engineer</strong> with 5+ years of experience across <strong>MResult, Gamers Tag, Kaamwork and Apty</strong>. Building AI, analytics and distributed platforms across RAG, forecasting, pharma systems and real-time services.</p>
+              <p className="hero-summary"><strong>Backend and GenAI engineer</strong> with 5+ years of experience building intelligent systems across <strong>pharma, supply chain, gaming and enterprise platforms</strong>. I turn complex problems into reliable, scalable products.</p>
             </div>
 
             <aside className="hero-panel">
@@ -100,6 +100,7 @@ export default function Home() {
         <section id="skills" className="section">
           <p className="section-kicker">05 · TOOLKIT</p>
           <h2 className="skills-title">Technologies<br />I work with.</h2>
+          <p className="skills-summary">My toolkit combines product-minded engineering with production-grade backend, AI and cloud systems.</p>
           <div className="skills-grid">{profile.skills.map((skill) => <div key={skill}><span>•</span>{skill}</div>)}</div>
         </section>
 

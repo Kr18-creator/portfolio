@@ -7,10 +7,10 @@ export const profile = {
   name: "Kumari Rashmi",
   role: "AI · Backend Engineer · Technical Lead",
   tagline:
-    "Backend and GenAI engineer with 5+ years of experience across MResult, Gamers Tag, Kaamwork and Apty, designing and shipping production systems end to end.",
+    "Technical Lead and backend engineer who designs, ships and scales intelligent systems—from GenAI and RAG platforms to forecasting engines and real-time distributed services.",
   about: [
-    "I'm a backend and GenAI engineer with experience at MResult, Gamers Tag, Kaamwork and Apty, currently leading AI and analytics platforms for pharmaceutical clients including Pfizer, Eli Lilly and Revvity.",
-    "I specialize in Python, FastAPI, RAG and agentic AI systems, forecasting analytics and data pipelines—alongside real-time, event-driven Node.js and TypeScript backends, distributed systems, and scalable onboarding and invoicing platforms.",
+    "I am an engineer driven by complex problems and measurable outcomes. Across MResult, Gamers Tag, Kaamwork and Apty, I have owned systems end to end—from system architecture and backend development to AI integration, team leadership and production delivery.",
+    "My work spans pharmaceutical analytics, supply-chain intelligence, agentic AI, real-time communities and enterprise operations. I build with Python, FastAPI, RAG, LLM integrations, Node.js and event-driven architectures—turning ambiguous requirements into reliable, scalable products.",
   ],
   skills: [
     "Python", "SQL", "TypeScript", "JavaScript", "Bash",
@@ -77,11 +77,11 @@ export const experience: TimelineItem[] = [
     org: "MResult Technologies",
     period: "May 2025 — Present",
     points: [
-      "Built a supply chain planning view for 25+ planners across 17 distribution centres, saving 30+ reporting hours every week.",
-      "Reduced stockouts by 37% with a cross-plant stock recommendation engine and cut inventory disposition costs by $25M.",
-      "Corrected 10M+ material master records, reducing data errors by nearly 30%.",
-      "Designed and led Pfizer's Metis platform end to end, serving 10,000+ users and saving 70% of ticket-writing time.",
-      "Led a 10-person cross-functional team and expanded the Pfizer engagement by ₹30 lakh.",
+      "Architected a unified supply-chain command centre for 25+ planners across 17 distribution centres, eliminating fragmented reporting and saving 30+ hours every week.",
+      "Built an intelligent cross-plant recommendation engine that reduced stockouts by 37% and drove $25M in inventory disposition savings.",
+      "Engineered material-master validation and scraping pipelines that corrected 10M+ records and reduced data errors by nearly 30%.",
+      "Led Metis end to end for Pfizer—a RAG-powered Jira task platform serving 10,000+ users and reducing ticket-writing time by 70%.",
+      "Directed a 10-person cross-functional team across engineering, QA and prompt design; owned architecture, sprint planning and code reviews while expanding the engagement by ₹30 lakh.",
     ],
   },
   {
@@ -89,10 +89,10 @@ export const experience: TimelineItem[] = [
     org: "Gamers Tag",
     period: "Aug 2022 — Dec 2023 · May 2024 — May 2025",
     points: [
-      "Architected REST and event-driven WebSocket services with Redis, reducing latency by 20% for concurrent users.",
-      "Automated 80% of operational workflows with n8n and AI-assisted content processing, reducing manual workforce needs by 65%.",
-      "Migrated JavaScript services to TypeScript and re-architected PostgreSQL data into Neo4j, improving graph query performance 3x.",
-      "Built GT Job and GT News recommendation systems to deliver personalized jobs and news using user interests, engagement signals and AI-assisted content processing.",
+      "Architected distributed REST and event-driven WebSocket services with Redis, improving latency by 20% across live tournament, chat and community features.",
+      "Designed GT Job and GT News recommendation systems using user interests and engagement signals, supported by n8n and AI-assisted content pipelines.",
+      "Automated 80% of operational workflows and reduced manual workforce requirements by 65% through scalable ingestion and content-processing systems.",
+      "Led the JavaScript-to-TypeScript migration and re-architected PostgreSQL into Neo4j, improving graph-based social and team analytics by 3x.",
     ],
   },
   {
@@ -100,8 +100,8 @@ export const experience: TimelineItem[] = [
     org: "Kaamwork",
     period: "Jan 2024 — Apr 2024",
     points: [
-      "Led invoicing and onboarding systems across 15+ companies, designing APIs and backend services for contract-to-invoice workflows.",
-      "Resolved critical payroll-generation and wallet-management bugs, restoring accurate payouts.",
+      "Owned invoicing and employee-onboarding systems across 15+ companies—from contract-to-invoice APIs to backend services powering the client dashboard.",
+      "Diagnosed and resolved critical payroll and wallet-management defects, restoring accurate, reliable payouts for day-to-day operations.",
     ],
   },
   {
@@ -109,8 +109,8 @@ export const experience: TimelineItem[] = [
     org: "Apty",
     period: "Jun 2021 — Aug 2022",
     points: [
-      "Built the global tenant dashboard and migrated data to a distributed database, reducing database queries by 50%.",
-      "Designed and executed 500+ test cases and served as on-call engineer for customer issue resolution.",
+      "Built a global tenant and employee dashboard, then migrated its data layer to a distributed database—reducing database queries by 50%.",
+      "Designed and executed 500+ test cases across core product flows and served as on-call engineer for customer issues, triage and feature delivery.",
     ],
   },
 ];

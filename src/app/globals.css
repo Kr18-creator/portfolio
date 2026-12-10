@@ -138,19 +138,23 @@ footer { display:flex; height:70px; align-items:center; justify-content:space-be
 .radial-link:hover span { color:var(--red); }
 .radial-rings { position:absolute; inset:0; width:100%; height:100%; pointer-events:none; }.radial-rings circle { fill:none; stroke:rgba(255,255,255,.16); stroke-width:1; stroke-dasharray:5 8; }
 
-html[data-theme="light"] body { --navy:#f4f1e8; --navy-2:#e6e1d5; --line:rgba(7,18,37,.15); background:#f4f1e8; color:#071225; }
-html[data-theme="light"] .topbar { background:rgba(244,241,232,.92); }
-html[data-theme="light"] .topbar nav a { color:#657087; } html[data-theme="light"] .topbar nav a.nav-active, html[data-theme="light"] .topbar nav a:hover { color:#071225; }
-html[data-theme="light"] .hero-panel, html[data-theme="light"] .live-status { background:rgba(255,255,255,.78); }
-html[data-theme="light"] .hero-summary, html[data-theme="light"] .prose, html[data-theme="light"] .project-card p, html[data-theme="light"] .timeline-item ul { color:#4d5969; }
-html[data-theme="light"] .hero-summary strong { color:#071225; }
-html[data-theme="light"] .hero-copy h1 span:last-child { -webkit-text-stroke-color:#071225; }
-html[data-theme="light"] .hero-watermark { color:rgba(7,18,37,.035); }
-html[data-theme="light"] .project-card { background:rgba(7,18,37,.025); }
-html[data-theme="light"] .timeline-dot { border-color:#f4f1e8; }
-html[data-theme="light"] .theme-sun { border-color:#071225; }
-html[data-theme="light"] .theme-sun::after { box-shadow:0 0 0 3px #f4f1e8; }
-html[data-theme="light"] .radial-overlay { background:rgba(244,241,232,.94); }
+html[data-theme="light"] body { --navy:#ffffff; --navy-2:#f2f2f2; --line:rgba(0,0,0,.16); background:#ffffff; color:#050505; }
+html[data-theme="light"] .topbar { background:rgba(255,255,255,.92); }
+html[data-theme="light"] .topbar nav a { color:#555555; } html[data-theme="light"] .topbar nav a.nav-active, html[data-theme="light"] .topbar nav a:hover { color:#050505; }
+html[data-theme="light"] .hero-panel, html[data-theme="light"] .live-status { background:rgba(255,255,255,.92); }
+html[data-theme="light"] .hero-summary, html[data-theme="light"] .prose, html[data-theme="light"] .project-card p, html[data-theme="light"] .timeline-item ul, html[data-theme="light"] .skills-summary { color:#555555; }
+html[data-theme="light"] .hero-summary strong { color:#050505; }
+html[data-theme="light"] .hero-copy h1 span:last-child { -webkit-text-stroke-color:#050505; }
+html[data-theme="light"] .hero-watermark { color:rgba(0,0,0,.035); }
+html[data-theme="light"] .project-card { background:rgba(0,0,0,.025); }
+html[data-theme="light"] .timeline-dot { border-color:#ffffff; }
+html[data-theme="light"] .theme-sun { border-color:#050505; }
+html[data-theme="light"] .theme-sun::after { box-shadow:0 0 0 3px #ffffff; }
+html[data-theme="light"] .radial-overlay { background:rgba(255,255,255,.94); }
+
+html[data-theme="dark"] body { --navy:#050505; --navy-2:#111111; --line:rgba(255,255,255,.16); background:#050505; color:#ffffff; }
+html[data-theme="dark"] .topbar { background:rgba(5,5,5,.92); }
+html[data-theme="dark"] .hero-panel { background:rgba(17,17,17,.88); }
 
 @keyframes heroInLeft { from {opacity:0;transform:translateX(-55px)} to {opacity:1;transform:translateX(0)} }
 @keyframes heroInRight { from {opacity:0;transform:translateX(55px)} to {opacity:1;transform:translateX(0)} }
